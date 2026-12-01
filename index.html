@@ -54,7 +54,7 @@
   <header class="hero">
     <div class="shield" aria-hidden="true">🛡️</div>
     <h1>Hasta+ Privacy Policy</h1>
-    <p class="meta">Hasta+: Air Gestures control · Flashmonk Developer · Effective 1 December 2026 (updated for Automatic scroll, version 1.1.1)</p>
+    <p class="meta">Hasta+: Air Gestures control · Flashmonk Developer · Effective 1 December 2026 (updated for Auto clicker and Blink scroll, version 1.1.2)</p>
     <p class="lead">Hasta+ reads your hand gestures with the front camera, entirely on your phone. Camera frames are processed in memory and thrown away: never saved, uploaded or used for training. There are no analytics and no crash reporting, and we never sell or share your data.</p>
   </header>
 
@@ -94,6 +94,7 @@
     <h2><span class="ic">📷</span>The camera</h2>
     <ul>
       <li><strong>On the phone only.</strong> Hand tracking uses an open-source on-device model (Google MediaPipe), with Hasta AI, our own recognition layer, running on top of it. Both work fully offline.</li>
+      <li><strong>Blink scroll.</strong> If you turn on Blink scroll (in Lab), the front camera uses an on-device face model (Google MediaPipe) only to tell whether your eyes are open or closed and that you're facing the phone. It does not recognise or identify you. The only thing kept is a few calibration numbers for your eyes, stored on your phone; no face image or face data is saved or sent.</li>
       <li><strong>Frames are never kept.</strong> Each camera frame is turned into hand-position numbers (landmarks) in memory and then discarded. No frame is written to storage or sent anywhere.</li>
       <li><strong>Only while it's on.</strong> The camera runs only while gesture control is turned on, so Android's camera indicator always tells the truth. It pauses on the lock screen unless you allow it.</li>
     </ul>
@@ -130,7 +131,7 @@
 
   <section id="a11y">
     <h2><span class="ic">♿</span>Accessibility service</h2>
-    <p>If you turn it on, Hasta+ uses Android's Accessibility Service API to carry out the actions you assign to gestures, such as scrolling, going back, or pressing a button like Like or Next. To press a named button, it looks at the buttons on the screen at that moment to find the right one. It does not store, log or send what is on your screen, and it is blocked on password fields and banking apps by default. Automatic scroll, an optional feature in Lab, uses the same service to scroll the app you pick, with no gestures: while it runs it only notices that the page moved (so it can pause when you scroll yourself or stop at the end of a page), never what the page shows. It stops when you leave that app or turn the screen off, and it never runs in blocked apps. You can turn it off at any time in Android Settings › Accessibility.</p>
+    <p>If you turn it on, Hasta+ uses Android's Accessibility Service API to carry out the actions you assign to gestures, such as scrolling, going back, or pressing a button like Like or Next. To press a named button, it looks at the buttons on the screen at that moment to find the right one. It does not store, log or send what is on your screen, and it is blocked on password fields and banking apps by default. Automatic scroll, an optional feature in Lab, uses the same service to scroll the app you pick, with no gestures: while it runs it only notices that the page moved (so it can pause when you scroll yourself or stop at the end of a page), never what the page shows. It stops when you leave that app or turn the screen off, and it never runs in blocked apps. Auto clicker, also in Lab, uses the service to tap and swipe only the spots you place in the app you pick; it never looks at the screen, and the spot positions are kept on your phone. Blink scroll uses it to swipe to the next video in Instagram, YouTube Shorts and TikTok when you blink. You can turn it off at any time in Android Settings › Accessibility.</p>
   </section>
 
   <section id="permissions">
