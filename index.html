@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hasta+ Privacy Policy</title>
-<meta name="description" content="How Hasta+ handles your data: gestures are read on your phone, camera frames are never kept, and nothing is sold.">
+<meta name="description" content="How Hasta+ handles your data: gestures, sensors and notification rules run on your phone, camera frames are never kept, and nothing is sold.">
 <style>
   :root {
     --bg: #f3f6f4; --card: #ffffff; --fg: #17201b; --muted: #5f6b64; --rule: #dde6e0;
@@ -54,12 +54,12 @@
   <header class="hero">
     <div class="shield" aria-hidden="true">🛡️</div>
     <h1>Hasta+ Privacy Policy</h1>
-    <p class="meta">Hasta+: Air Gestures control · Flashmonk Developer · Effective 1 December 2026 (updated for Auto clicker and Blink scroll, version 1.1.2)</p>
-    <p class="lead">Hasta+ reads your hand gestures with the front camera, entirely on your phone. Camera frames are processed in memory and thrown away: never saved, uploaded or used for training. There are no analytics and no crash reporting, and we never sell or share your data.</p>
+    <p class="meta">Hasta+: Air Gestures control · Flashmonk Developer · Last updated 10 December 2026 (version 1.1.6)</p>
+    <p class="lead">Hasta+ works on your phone. Camera frames, sensor readings and notifications are processed in memory and never saved or sent. There is no account, no analytics and no crash reporting, and we never sell or share your data.</p>
   </header>
 
   <div class="glance">
-    <div><b>On-device</b><span>Gesture AI runs on your phone, even offline</span></div>
+    <div><b>On-device</b><span>Gestures, sensors and rules run on your phone</span></div>
     <div><b>0 images</b><span>Camera frames are never kept or sent</span></div>
     <div><b>Never sold</b><span>No analytics, no data brokers</span></div>
   </div>
@@ -67,102 +67,134 @@
   <nav class="toc" aria-label="Contents">
     <strong>Contents</strong>
     <ol>
-      <li><a href="#collect">What we collect</a></li>
+      <li><a href="#collect">What leaves your phone</a></li>
       <li><a href="#camera">The camera</a></li>
+      <li><a href="#lab">Lab features</a></li>
+      <li><a href="#a11y">Accessibility service</a></li>
+      <li><a href="#notifications">Notification access</a></li>
+      <li><a href="#permissions">Permissions</a></li>
       <li><a href="#phone">What stays on your phone</a></li>
       <li><a href="#invites">Invite friends</a></li>
-      <li><a href="#a11y">Accessibility service</a></li>
-      <li><a href="#permissions">Permissions</a></li>
       <li><a href="#ads">Ads</a></li>
       <li><a href="#play">Google Play and purchases</a></li>
+      <li><a href="#security">Security</a></li>
       <li><a href="#delete">Deleting your data</a></li>
       <li><a href="#contact">Children, changes and contact</a></li>
     </ol>
   </nav>
 
   <section id="collect">
-    <h2><span class="ic">📋</span>What we collect</h2>
-    <p>Hasta+ works without an account, and you never give us your name, email or phone number. It contains no analytics or crash-reporting software. The only information that leaves your phone is:</p>
+    <h2><span class="ic">📋</span>What leaves your phone</h2>
+    <p>Hasta+ needs no account, and you never give us your name, email or phone number. Only three things ever leave your phone:</p>
     <ul>
-      <li>for the <a href="#invites">Invite friends</a> programme, a small anonymous record described below, stored in Google Firebase;</li>
-      <li>what Google needs to show ads to free users (<a href="#ads">Ads</a>) and to run Google Play (<a href="#play">Google Play and purchases</a>), handled by Google under Google's own privacy policy.</li>
+      <li><strong>Invite friends</strong>: a small anonymous record, stored in Google Firebase (<a href="#invites">details</a>).</li>
+      <li><strong>Ads</strong>: what Google AdMob needs to show ads to free users (<a href="#ads">details</a>).</li>
+      <li><strong>Google Play</strong>: purchases, update checks and ratings, handled by Google (<a href="#play">details</a>).</li>
     </ul>
-    <p>We do not sell, rent or share your data with anyone, and we do not use it for advertising.</p>
+    <p><strong>Shared with others:</strong> nothing beyond the Google services named above, which act for us or under Google's own privacy policy. We do not sell, rent or share your data, and we do not use it for advertising.</p>
   </section>
 
   <section id="camera">
     <h2><span class="ic">📷</span>The camera</h2>
     <ul>
-      <li><strong>On the phone only.</strong> Hand tracking uses an open-source on-device model (Google MediaPipe), with Hasta AI, our own recognition layer, running on top of it. Both work fully offline.</li>
-      <li><strong>Blink scroll.</strong> If you turn on Blink scroll (in Lab), the front camera uses an on-device face model (Google MediaPipe) only to tell whether your eyes are open or closed and that you're facing the phone. It does not recognise or identify you. The only thing kept is a few calibration numbers for your eyes, stored on your phone; no face image or face data is saved or sent.</li>
-      <li><strong>Frames are never kept.</strong> Each camera frame is turned into hand-position numbers (landmarks) in memory and then discarded. No frame is written to storage or sent anywhere.</li>
-      <li><strong>Only while it's on.</strong> The camera runs only while gesture control is turned on, so Android's camera indicator always tells the truth. It pauses on the lock screen unless you allow it.</li>
+      <li><strong>Hands.</strong> Hand tracking uses an on-device model (Google MediaPipe) with Hasta AI, our recognition layer, on top. Both work fully offline.</li>
+      <li><strong>Eyes, for Blink scroll.</strong> If you turn on Blink scroll, the front camera uses an on-device face model only to tell whether your eyes are open and that you're facing the phone. It does not recognise who you are. Only a few calibration numbers for your eyes are kept, on your phone.</li>
+      <li><strong>Palms, for Palm reading.</strong> If you open Palm reading, the back camera takes one photo of your palm. It is read on your phone to trace the lines, then discarded. Only a drawing of your last reading is kept, on your phone.</li>
+      <li><strong>Frames are never kept.</strong> Each frame becomes position numbers in memory and is then discarded. No frame is saved, uploaded or used for training.</li>
+      <li><strong>Only while it's on.</strong> The camera runs only while gesture control or Blink scroll is on, so Android's camera indicator always tells the truth.</li>
     </ul>
   </section>
 
-  <section id="phone">
-    <h2><span class="ic">📱</span>What stays on your phone</h2>
-    <p>Hasta+ keeps the following in its private storage on your device, and nowhere else:</p>
-    <ul>
-      <li>Your settings, gesture mappings, macros and which apps use which gestures</li>
-      <li>Custom gestures you train, stored as hand-position numbers, never as images</li>
-      <li>Daily counts of which gestures you used, and a short log of when gesture control started, stopped or paused</li>
-      <li>Game scores, streaks and daily lives for the Hasta+ widget games</li>
-    </ul>
-    <p>Android cloud backup and device-to-device transfer are turned off for Hasta+. <strong>Backups you export</strong> (Settings › Privacy and backup) are saved as a file wherever you choose; the file is not encrypted, so keep it somewhere you trust. <strong>Photos, videos and drawings</strong> you save from Hasta+ Camera, Magic Pad or the games go to your gallery (Pictures/Hasta+ or Movies/Hasta+), where other apps with media access can see them. We never receive a copy of any of these.</p>
-  </section>
-
-  <section id="invites" class="new">
-    <h2><span class="ic">🎁</span>Invite friends <span class="tag">New</span></h2>
-    <p>You can share a link that gives a friend 15 days without ads, and earns you a month of premium for each friend who keeps using Hasta+. To count invites fairly and stop abuse, Hasta+ uses Google Firebase (Authentication, Cloud Functions and Cloud Firestore, run by Google) and the Google Play Integrity API.</p>
+  <section id="lab" class="new">
+    <h2><span class="ic">🧪</span>Lab features <span class="tag">New</span></h2>
+    <p>Each Lab feature is off until you turn it on, and runs entirely on your phone.</p>
     <div class="tablewrap">
     <table>
-      <tr><th>What is sent</th><th>Why</th></tr>
-      <tr><td>A random app ID from an anonymous Firebase sign-in (no name, email or Google account)</td><td>To recognise this copy of the app</td></tr>
-      <tr><td>A one-way scrambled (SHA-256) value made from your phone's Android ID; the ID itself never leaves the phone</td><td>So each phone can be invited only once, even after reinstalling</td></tr>
-      <tr><td>Your invite code, and the code of the friend who invited you, if any (read from the Google Play install link)</td><td>To link a friend to their inviter</td></tr>
-      <tr><td>Where you found Hasta+, as one word (a friend's invite, YouTube, Google ads, the Play Store, a website or other) and the link's campaign name, also read from the Google Play install link. Ad click IDs are never sent.</td><td>To count how many installs each place brings, as totals per day</td></tr>
-      <tr><td>The days you opened Hasta+ in your first week, whether setup is finished, and whether a paid plan is active</td><td>To decide when a friend qualifies, and to start earned months after a paid plan ends</td></tr>
-      <tr><td>A Google Play Integrity verdict (whether the app came from Google Play and runs on a genuine phone)</td><td>To stop fake installs</td></tr>
+      <tr><th>Feature</th><th>What it uses</th><th>What is kept</th></tr>
+      <tr><td><strong>Smart Notch</strong></td><td>A small overlay on the camera cutout that reacts to your touches. It never reads the screen.</td><td>Your settings, on your phone</td></tr>
+      <tr><td><strong>Mossy</strong></td><td>A see-through overlay over apps you pick, and which app is open (from the Accessibility service) to count per-app screen time. It never reads the screen.</td><td>Screen time per app for the last 7 days, on your phone. The share card is drawn on your phone and is sent only if you share it.</td></tr>
+      <tr><td><strong>Notification rules</strong></td><td>Notification access, to check new notifications against your rules (<a href="#notifications">details</a>)</td><td>Only your rules, with how often each ran</td></tr>
+      <tr><td><strong>Shake &amp; Tilt</strong></td><td>Accelerometer, gyroscope, proximity and light sensors, only while the screen is on. Readings are used in memory and never stored.</td><td>Your settings, on your phone</td></tr>
+      <tr><td><strong>Draw gesture</strong></td><td>An overlay strip on the screen edge and a floating bubble, to draw shapes. It never reads the screen.</td><td>Shapes you save, as point data, on your phone</td></tr>
+      <tr><td><strong>Palm reading</strong></td><td>The back camera, to read your palm for fun. The photo is read in memory and never saved or sent. A partner's hand (Compare palms) is not kept.</td><td>Your last reading as a drawing only (21 hand points and line positions). Share cards show the drawing, never the photo.</td></tr>
+      <tr><td><strong>Blink scroll</strong></td><td>The front camera, for eye openness only (<a href="#camera">details</a>)</td><td>A few eye calibration numbers</td></tr>
+      <tr><td><strong>Automatic scroll, Auto clicker</strong></td><td>The Accessibility service, in the app you pick (<a href="#a11y">details</a>)</td><td>Your settings and tap spots</td></tr>
     </table>
     </div>
-    <p>The server keeps, for each phone: its invite code, who invited it, those days, how many friends joined and qualified, and how much premium was earned. Nothing else: no camera images, contacts, location, screen content or anything you type. The data is stored in Google Cloud in Mumbai, India, is only reachable by our server functions, and is never shared or used for ads. It is kept while invites are in use; to delete it, email us your invite code (Settings › Invite friends) and we will remove it within 30 days.</p>
   </section>
 
   <section id="a11y">
     <h2><span class="ic">♿</span>Accessibility service</h2>
-    <p>If you turn it on, Hasta+ uses Android's Accessibility Service API to carry out the actions you assign to gestures, such as scrolling, going back, or pressing a button like Like or Next. To press a named button, it looks at the buttons on the screen at that moment to find the right one. It does not store, log or send what is on your screen, and it is blocked on password fields and banking apps by default. Automatic scroll, an optional feature in Lab, uses the same service to scroll the app you pick, with no gestures: while it runs it only notices that the page moved (so it can pause when you scroll yourself or stop at the end of a page), never what the page shows. It stops when you leave that app or turn the screen off, and it never runs in blocked apps. Auto clicker, also in Lab, uses the service to tap and swipe only the spots you place in the app you pick; it never looks at the screen, and the spot positions are kept on your phone. Blink scroll uses it to swipe to the next video in Instagram, YouTube Shorts and TikTok when you blink. You can turn it off at any time in Android Settings › Accessibility.</p>
+    <p>If you turn it on, Hasta+ uses Android's Accessibility Service API to carry out the actions you choose (scroll, go back, swipe to the next video, tap a spot) and to know which app is open, so features can switch on and off per app. It reads what's on screen only when a feature needs it: to press a named button such as Like or Next, it looks at the buttons shown at that moment. It never stores, logs or sends screen content, and it stays off in password fields and banking apps by default. The Lab overlays (Smart Notch, Mossy, Draw gesture) are drawn through this service and never read the screen. You can turn it off at any time in Android Settings › Accessibility.</p>
+  </section>
+
+  <section id="notifications" class="new">
+    <h2><span class="ic">🔔</span>Notification access <span class="tag">New</span></h2>
+    <p>Hasta+ has two optional entries in Android's Notification access:</p>
+    <ul>
+      <li><strong>Media controls</strong>: only to control what's playing, such as seeking or liking. It does not read your notifications.</li>
+      <li><strong>Notification rules</strong>: reads each new notification on your phone to check it against the rules you made, then drops it. Notification content is never stored, logged or sent. Only your rules are kept.</li>
+    </ul>
+    <p>A rule can play a custom alert, read a notification aloud using your phone's own text-to-speech, or press a button on the notification that you chose. Notifications that look like one-time codes (and those whose codes Android hides) are never read aloud. Pay, send, reply, call and delete buttons are never pressed, and buttons that approve sign-ins are pressed only for apps you chose, after a warning you accept.</p>
   </section>
 
   <section id="permissions">
     <h2><span class="ic">🔑</span>Permissions and why they are used</h2>
     <ul>
-      <li><strong>Camera</strong>: to see your hand gestures, and to take photos and videos in Hasta+ Camera.</li>
+      <li><strong>Camera</strong>: to see your hands (and your eyes for Blink scroll), and to take photos and videos in Hasta+ Camera.</li>
       <li><strong>Microphone</strong>: only to record sound with videos in Hasta+ Camera. You can turn sound off.</li>
       <li><strong>Notifications</strong> and <strong>foreground service</strong>: to show that gesture control is running and let you stop it, and to tell you when a friend you invited qualifies.</li>
       <li><strong>Run at startup</strong>: to bring gesture control back after a restart, if you chose that.</li>
-      <li><strong>Media controls (optional notification access)</strong>: only to control what's playing, such as seeking or liking. Hasta+ does not read your notifications.</li>
-      <li><strong>Phone calls (optional)</strong>: asked for only if you assign a gesture to answer or reject calls.</li>
+      <li><strong>Phone calls (optional)</strong>: asked for only if you set a gesture or lift to ear to answer or end calls.</li>
+      <li><strong>Motion sensors</strong>: for Shake &amp; Tilt, as above. No permission prompt is needed.</li>
       <li><strong>Biometrics</strong>: only if you turn on Privacy lock. Android does the check; Hasta+ never receives your fingerprint or face data.</li>
       <li><strong>Internet</strong>: for ads, Google Play and Invite friends, as described here.</li>
-      <li><strong>Installed apps (WhatsApp)</strong>: only to show a WhatsApp share button when WhatsApp is installed.</li>
+      <li><strong>Installed apps</strong>: to list apps you can choose in settings, and to show a WhatsApp share button when WhatsApp is installed.</li>
     </ul>
     <p>Hasta+ does not use your location or contacts.</p>
   </section>
 
+  <section id="phone">
+    <h2><span class="ic">📱</span>What stays on your phone</h2>
+    <p>Kept in Hasta+'s private storage, and nowhere else: your settings, gesture mappings and macros; custom gestures (as hand-position numbers, never images); notification rules; saved drawing shapes; Mossy screen time; daily gesture counts and a short on/off log; and game scores.</p>
+    <p>Android cloud backup is turned off. A <strong>backup you export</strong> (Settings › Privacy and backup) is a local file saved wherever you choose; it is not encrypted, so keep it somewhere you trust. <strong>Photos, videos and drawings</strong> you save from Hasta+ Camera, Magic Pad or the games go to your gallery, where other apps with media access can see them. We never receive a copy.</p>
+  </section>
+
+  <section id="invites">
+    <h2><span class="ic">🎁</span>Invite friends</h2>
+    <p>Share a link that gives a friend 15 days without ads, and earn a month of premium for each friend who keeps using Hasta+. To count invites fairly and stop abuse, Hasta+ uses Google Firebase (Authentication, Cloud Functions and Cloud Firestore) and the Google Play Integrity API.</p>
+    <div class="tablewrap">
+    <table>
+      <tr><th>What is sent</th><th>Why</th></tr>
+      <tr><td>A random app ID from an anonymous Firebase sign-in (no name, email or Google account)</td><td>To recognise this copy of the app</td></tr>
+      <tr><td>A one-way scrambled (SHA-256) value made from your phone's Android ID; the ID itself never leaves the phone</td><td>So each phone can be invited only once, even after reinstalling</td></tr>
+      <tr><td>Your invite code, and the code of the friend who invited you, if any (from the Google Play install link)</td><td>To link a friend to their inviter</td></tr>
+      <tr><td>Where you found Hasta+, as one word (a friend's invite, YouTube, Google ads, the Play Store, a website or other) and the link's campaign name. Ad click IDs are never sent.</td><td>To count installs per source, as daily totals</td></tr>
+      <tr><td>The days you opened Hasta+ in your first week, whether setup is finished, and whether a paid plan is active</td><td>To decide when a friend qualifies, and to start earned months after a paid plan ends</td></tr>
+      <tr><td>A Google Play Integrity verdict (whether the app came from Google Play and runs on a genuine phone)</td><td>To stop fake installs</td></tr>
+    </table>
+    </div>
+    <p>The server keeps, for each phone: the scrambled phone value, its invite code, when it was created, who invited it, where it came from, the days it was opened, whether it qualified, how many friends joined and qualified, and how much premium was earned. No personal information: no camera images, contacts, location, screen content, notifications or anything you type. It is stored in Google Cloud in Mumbai, India, and is never shared or used for ads.</p>
+  </section>
+
   <section id="ads">
     <h2><span class="ic">📣</span>Ads</h2>
-    <p>Hasta+ shows no ads with premium, or for 15 days when a friend invited you. Otherwise the free version shows ads from Google AdMob, and in the widget games you can choose to watch a short video for an extra life. Like most mobile ads, AdMob may use your device's advertising ID, IP address and basic device information to show and measure ads. In the European Economic Area, the UK and Switzerland, you are asked for consent first, and you can change your choice later in Settings › Privacy and backup. You can reset or delete your advertising ID in Android Settings › Privacy › Ads. Learn more in <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
+    <p>No ads with premium, or for 15 days when a friend invited you. Otherwise the free version shows ads from Google AdMob, and in the widget games you can choose to watch a short video for an extra life. AdMob may use your device's advertising ID, IP address and basic device information to show and measure ads. In the European Economic Area, the UK and Switzerland you are asked for consent first, and you can change your choice in Settings › Privacy and backup. You can reset or delete your advertising ID in Android Settings › Privacy › Ads. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
   </section>
 
   <section id="play">
     <h2><span class="ic">🛒</span>Google Play and purchases</h2>
-    <p>Hasta+ asks the Google Play Store app whether a newer version is available, and the Rate Hasta+ button opens the app's Google Play page. Paid plans are bought through Google Play: Google handles the payment, and we never see your card or payment details. Hasta+ checks with Google Play only which plan you own.</p>
+    <p>Subscriptions and one-time add-ons (such as extra Smart Notch gestures or Notification rules' custom alert) are bought through Google Play billing. Google handles the payment; we never see your card or payment details, and Hasta+ asks Google Play only which plans and add-ons you own. Hasta+ also asks the Play Store whether a newer version is available, and the Rate Hasta+ button opens its Play page.</p>
+  </section>
+
+  <section id="security">
+    <h2><span class="ic">🔒</span>Security</h2>
+    <p>Everything Hasta+ sends travels over encrypted connections (HTTPS). The Invite friends record can be reached only by our server functions. Data on your phone sits in Hasta+'s private app storage, which other apps cannot read.</p>
   </section>
 
   <section id="delete">
     <h2><span class="ic">🗑️</span>Deleting your data</h2>
-    <p>You can remove custom gestures, mappings and macros inside the app. Uninstalling Hasta+ permanently deletes everything it stored on your phone. Photos, videos and drawings in your gallery are separate files you can delete yourself. For your Invite friends record, email us your invite code and we will delete it within 30 days.</p>
+    <p>You can delete custom gestures, mappings, macros, rules and drawing shapes inside the app. Mossy keeps screen time for 7 days only. Uninstalling Hasta+ deletes everything it stored on your phone. Photos, videos and drawings in your gallery are separate files you can delete yourself. For your Invite friends record, email us your invite code (Settings › Invite friends) and we will delete it within 30 days.</p>
   </section>
 
   <section id="contact">
