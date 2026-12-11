@@ -72,6 +72,7 @@
       <li><a href="#lab">Lab features</a></li>
       <li><a href="#a11y">Accessibility service</a></li>
       <li><a href="#notifications">Notification access</a></li>
+      <li><a href="#gpay">Google Pay and payment apps</a></li>
       <li><a href="#permissions">Permissions</a></li>
       <li><a href="#phone">What stays on your phone</a></li>
       <li><a href="#invites">Invite friends</a></li>
@@ -137,6 +138,16 @@
       <li><strong>Notification rules</strong>: reads each new notification on your phone to check it against the rules you made, then drops it. Notification content is never stored, logged or sent. Only your rules are kept.</li>
     </ul>
     <p>A rule can play a custom alert, read a notification aloud using your phone's own text-to-speech, or press a button on the notification that you chose. Notifications that look like one-time codes (and those whose codes Android hides) are never read aloud. Pay, send, reply, call and delete buttons are never pressed, and buttons that approve sign-ins are pressed only for apps you chose, after a warning you accept.</p>
+  </section>
+
+  <section id="gpay">
+    <h2><span class="ic">💳</span>Google Pay and other payment apps</h2>
+    <p>Google Pay (India) blocks payments, showing "Payments blocked for safety", if a downloaded Accessibility service such as Hasta+'s has been on at any time since your phone last started. This follows NPCI's Mobile Application Security Framework; Android's built-in TalkBack, Voice Access and Switch Access are exempt (<a href="https://support.google.com/pay/india/answer/17165523">Google's help page</a>). Switching Hasta+ off just before paying is not enough: only a restart with it off clears the block.</p>
+    <ul>
+      <li><strong>What Hasta+ does:</strong> Google Pay is on Hasta+'s "Turn off Accessibility" list by default. When Google Pay opens, Hasta+ stops and switches its own Accessibility service off. Hasta+ never opens Google Pay, never reads its screen, and recognises it only by its package name.</li>
+      <li><strong>To pay with Google Pay:</strong> tap "Off for payments" on Hasta+'s notification (or switch Hasta+ off in Accessibility settings), restart your phone, pay, then turn Hasta+ back on.</li>
+      <li>Hasta+ does not present itself as an accessibility tool to get around this check.</li>
+    </ul>
   </section>
 
   <section id="permissions">
