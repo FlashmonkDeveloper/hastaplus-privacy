@@ -54,7 +54,7 @@
   <header class="hero">
     <div class="shield" aria-hidden="true">🛡️</div>
     <h1>Hasta+ Privacy Policy</h1>
-    <p class="meta">Hasta+: Air Gestures control · Flashmonk Developer · Last updated 10 December 2026 (version 1.1.6)</p>
+    <p class="meta">Hasta+: Air Gestures control · Flashmonk Developer · Last updated 15 December 2026 (version 1.2.1)</p>
     <p class="lead">Hasta+ works on your phone. Camera frames, sensor readings and notifications are processed in memory and never saved or sent. There is no account, no analytics and no crash reporting, and we never sell or share your data.</p>
   </header>
 
@@ -100,7 +100,7 @@
     <ul>
       <li><strong>Hands.</strong> Hand tracking uses an on-device model (Google MediaPipe) with Hasta AI, our recognition layer, on top. Both work fully offline.</li>
       <li><strong>Eyes, for Blink scroll.</strong> If you turn on Blink scroll, the front camera uses an on-device face model only to tell whether your eyes are open and that you're facing the phone. It does not recognise who you are. Only a few calibration numbers for your eyes are kept, on your phone.</li>
-      <li><strong>Palms, for Palm reading.</strong> If you open Palm reading, the camera you choose (back or front) takes one photo of your palm. It is read on your phone to trace the lines, then discarded. Only a drawing of your last reading is kept, on your phone.</li>
+      <li><strong>Palms, for Palm reading (versions before 1.2.1 only).</strong> Version 1.2.1 removed Palm reading. In earlier versions, if you open it, the camera you choose (back or front) takes one photo of your palm. It is read on your phone to trace the lines, then discarded. Only a drawing of your last reading is kept, on your phone.</li>
       <li><strong>Frames are never kept.</strong> Each frame becomes position numbers in memory and is then discarded. No frame is saved, uploaded or used for training.</li>
       <li><strong>Only while it's on.</strong> The camera runs only while gesture control or Blink scroll is on, so Android's camera indicator always tells the truth.</li>
     </ul>
@@ -117,7 +117,8 @@
       <tr><td><strong>Notification rules</strong></td><td>Notification access, to check new notifications against your rules (<a href="#notifications">details</a>)</td><td>Only your rules, with how often each ran</td></tr>
       <tr><td><strong>Shake &amp; Tilt</strong></td><td>Accelerometer, gyroscope, proximity and light sensors, only while the screen is on. Readings are used in memory and never stored.</td><td>Your settings, on your phone</td></tr>
       <tr><td><strong>Draw gesture</strong></td><td>An overlay strip on the screen edge and a floating bubble, to draw shapes. It never reads the screen.</td><td>Shapes you save, as point data, on your phone</td></tr>
-      <tr><td><strong>Palm reading</strong></td><td>The back or front camera (your choice), to read your palm for fun. The photo is read in memory and never saved or sent. A partner's hand (Compare palms) is not kept.</td><td>Your last reading as a drawing only (21 hand points and line positions). Share cards show the drawing, never the photo.</td></tr>
+      <tr><td><strong>Reel Count</strong></td><td>The Accessibility service, to see which app is open and when an Instagram Reels, YouTube Shorts or TikTok video feed moves, so it can count videos. It never reads captions, comments or who posted. If you set a daily limit, it covers that feed once you reach it and can go back or to the home screen for you (<a href="#a11y">details</a>).</td><td>How many videos you watched per app each day, for the last 30 days, on your phone, plus your settings</td></tr>
+      <tr><td><strong>Palm reading</strong> (removed in 1.2.1)</td><td>In earlier versions: the back or front camera (your choice), to read your palm for fun. The photo is read in memory and never saved or sent. A partner's hand (Compare palms) is not kept.</td><td>Your last reading as a drawing only (21 hand points and line positions). Share cards show the drawing, never the photo.</td></tr>
       <tr><td><strong>Blink scroll</strong></td><td>The front camera, for eye openness only (<a href="#camera">details</a>)</td><td>A few eye calibration numbers</td></tr>
       <tr><td><strong>Automatic scroll, Auto clicker</strong></td><td>The Accessibility service, in the app you pick (<a href="#a11y">details</a>)</td><td>Your settings and tap spots</td></tr>
     </table>
@@ -126,7 +127,7 @@
 
   <section id="a11y">
     <h2><span class="ic">♿</span>Accessibility service</h2>
-    <p>If you turn it on, Hasta+ uses Android's Accessibility Service API to carry out the actions you choose (scroll, go back, swipe to the next video, tap a spot) and to know which app is open, so features can switch on and off per app. It reads what's on screen only when a feature needs it: to press a named button such as Like or Next, it looks at the buttons shown at that moment. It never stores, logs or sends screen content, and it stays off in password fields and banking apps by default. The Lab overlays (Smart Notch, Mossy, Draw gesture) are drawn through this service and never read the screen. You can turn it off at any time in Android Settings › Accessibility.</p>
+    <p>If you turn it on, Hasta+ uses Android's Accessibility Service API to carry out the actions you choose (scroll, go back, swipe to the next video, tap a spot) and to know which app is open, so features can switch on and off per app. It reads what's on screen only when a feature needs it: to press a named button such as Like or Next, it looks at the buttons shown at that moment. For Reel Count, it checks whether a Reels, Shorts or TikTok video feed is showing and notices when it moves. It never stores, logs or sends screen content, and it stays off in password fields and banking apps by default. The Lab overlays (Smart Notch, Mossy, Draw gesture) are drawn through this service and never read the screen. You can turn it off at any time in Android Settings › Accessibility.</p>
     <p><strong>Volume keys.</strong> If you turn on Draw gesture's "Press both volume keys", the Accessibility service also sees presses of the volume up and volume down keys, only to notice both pressed together. Single presses pass straight through. It does not see any other key or anything you type, and key presses are never stored or sent.</p>
   </section>
 
@@ -170,7 +171,7 @@
 
   <section id="phone">
     <h2><span class="ic">📱</span>What stays on your phone</h2>
-    <p>Kept in Hasta+'s private storage, and nowhere else: your settings, gesture mappings and macros; custom gestures (as hand-position numbers, never images); notification rules; saved drawing shapes; Mossy screen time; daily gesture counts and a short on/off log; and game scores.</p>
+    <p>Kept in Hasta+'s private storage, and nowhere else: your settings, gesture mappings and macros; custom gestures (as hand-position numbers, never images); notification rules; saved drawing shapes; Mossy screen time; Reel Count's daily video counts; daily gesture counts and a short on/off log; and game scores.</p>
     <p>Android cloud backup is turned off. A <strong>backup you export</strong> (Settings › Privacy and backup) is a local file saved wherever you choose; it is not encrypted, so keep it somewhere you trust. <strong>Photos, videos and drawings</strong> you save from Hasta+ Camera, Magic Pad or the games go to your gallery, where other apps with media access can see them. We never receive a copy.</p>
   </section>
 
@@ -208,7 +209,7 @@
 
   <section id="delete">
     <h2><span class="ic">🗑️</span>Deleting your data</h2>
-    <p>You can delete custom gestures, mappings, macros, rules and drawing shapes inside the app. Mossy keeps screen time for 7 days only. Uninstalling Hasta+ deletes everything it stored on your phone. Photos, videos and drawings in your gallery are separate files you can delete yourself. For your Invite friends record, email us your invite code (Settings › Invite friends) and we will delete it within 30 days.</p>
+    <p>You can delete custom gestures, mappings, macros, rules and drawing shapes inside the app. Mossy keeps screen time for 7 days only, and Reel Count keeps video counts for 30 days only. Uninstalling Hasta+ deletes everything it stored on your phone. Photos, videos and drawings in your gallery are separate files you can delete yourself. For your Invite friends record, email us your invite code (Settings › Invite friends) and we will delete it within 30 days.</p>
   </section>
 
   <section id="contact">
