@@ -54,7 +54,7 @@
   <header class="hero">
     <div class="shield" aria-hidden="true">🛡️</div>
     <h1>Hasta+ Privacy Policy</h1>
-    <p class="meta">Hasta+: Air Gestures control · Flashmonk Developer · Last updated 15 December 2026 (version 1.2.1)</p>
+    <p class="meta">Hasta+: Air Gestures control · Flashmonk Developer · Last updated 18 December 2026 (version 1.2.2)</p>
     <p class="lead">Hasta+ works on your phone. Camera frames, sensor readings and notifications are processed in memory and never saved or sent. There is no account, no analytics and no crash reporting, and we never sell or share your data.</p>
   </header>
 
@@ -156,7 +156,7 @@
     <ul>
       <li><strong>Camera</strong>: to see your hands (and your eyes for Blink scroll), and to take photos and videos in Hasta+ Camera.</li>
       <li><strong>Microphone</strong>: only to record sound with videos in Hasta+ Camera. You can turn sound off.</li>
-      <li><strong>Notifications</strong> and <strong>foreground service</strong>: to show that gesture control is running and let you stop it, and to tell you when a friend you invited qualifies.</li>
+      <li><strong>Notifications</strong> and <strong>foreground service</strong>: to show that gesture control is running and let you stop it, to tell you when a friend you invited qualifies, and to send at most two tips in your first week: one if setup was left unfinished, one if Hasta+ wasn't used for a day. Those tips are decided on your phone, nothing about them is sent anywhere, and you can turn them off under "Getting started" in Hasta+'s notification settings.</li>
       <li><strong>Run at startup</strong>: to bring gesture control back after a restart, if you chose that.</li>
       <li><strong>Background power use</strong>: Hasta+ asks Android not to restrict its battery use, so the phone's battery saver doesn't stop gesture control while you use other apps. It doesn't give Hasta+ access to any data.</li>
       <li><strong>Phone calls (optional)</strong>: asked for only if you set a gesture or lift to ear to answer or end calls.</li>
@@ -177,7 +177,7 @@
 
   <section id="invites">
     <h2><span class="ic">🎁</span>Invite friends</h2>
-    <p>Share a link that gives a friend 15 days without ads, and earn a month of premium for each friend who keeps using Hasta+. To count invites fairly and stop abuse, Hasta+ uses Google Firebase (Authentication, Cloud Functions and Cloud Firestore) and the Google Play Integrity API.</p>
+    <p>Share a link: once a friend you invited finishes setup, you both get a month of Premium. To count invites fairly and stop abuse, Hasta+ uses Google Firebase (Authentication, Cloud Functions and Cloud Firestore) and the Google Play Integrity API.</p>
     <div class="tablewrap">
     <table>
       <tr><th>What is sent</th><th>Why</th></tr>
@@ -185,7 +185,7 @@
       <tr><td>A one-way scrambled (SHA-256) value made from your phone's Android ID; the ID itself never leaves the phone</td><td>So each phone can be invited only once, even after reinstalling</td></tr>
       <tr><td>Your invite code, and the code of the friend who invited you, if any (from the Google Play install link)</td><td>To link a friend to their inviter</td></tr>
       <tr><td>Where you found Hasta+, as one word (a friend's invite, YouTube, Google ads, the Play Store, a website or other) and the link's campaign name. Ad click IDs are never sent.</td><td>To count installs per source, as daily totals</td></tr>
-      <tr><td>The days you opened Hasta+ in your first week, whether setup is finished, and whether a paid plan is active</td><td>To decide when a friend qualifies, and to start earned months after a paid plan ends</td></tr>
+      <tr><td>The days you opened Hasta+ in your first week, whether setup is finished, and whether a paid plan is active</td><td>To decide when a friend qualifies (setup finished), and to start earned months after a paid plan ends</td></tr>
       <tr><td>A Google Play Integrity verdict (whether the app came from Google Play and runs on a genuine phone)</td><td>To stop fake installs</td></tr>
     </table>
     </div>
@@ -194,7 +194,7 @@
 
   <section id="ads">
     <h2><span class="ic">📣</span>Ads</h2>
-    <p>No ads with premium, or for 15 days when a friend invited you. Otherwise the free version shows ads from Google AdMob, and in the widget games you can choose to watch a short video for an extra life. AdMob may use your device's advertising ID, IP address and basic device information to show and measure ads. In the European Economic Area, the UK and Switzerland you are asked for consent first, and you can change your choice in Settings › Privacy and backup. You can reset or delete your advertising ID in Android Settings › Privacy › Ads. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
+    <p>No ads with premium, including a month of Premium from an invite. Otherwise the free version shows ads from Google AdMob. You can choose to watch a short video on Home to have no full-screen ads for 7 days (small ad cards still show), or in the widget games for an extra life. AdMob may use your device's advertising ID, IP address and basic device information to show and measure ads. In the European Economic Area, the UK and Switzerland you are asked for consent first, and you can change your choice in Settings › Privacy and backup. You can reset or delete your advertising ID in Android Settings › Privacy › Ads. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
   </section>
 
   <section id="play">
